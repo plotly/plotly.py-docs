@@ -12,10 +12,10 @@ thumbnail: thumbnail/mapbox-layers.png
 ---
 
 {% raw %}
-<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=89e35d12"><div class="prompt input_prompt">
 </div><div class="inner_cell">
 <div class="text_cell_render border-box-sizing rendered_html">
-<h2 id="Migrating-from-Mapbox-traces-to-MapLibre-traces">Migrating from Mapbox traces to MapLibre traces<a class="anchor-link" href="#Migrating-from-Mapbox-traces-to-MapLibre-traces">&#182;</a></h2><p>Plotly.py v5.24.0 introduced a set of trace types for maps with tile underlays, including from Plotly Express:</p>
+<h2 id="Migrating-from-Mapbox-traces-to-MapLibre-traces">Migrating from Mapbox traces to MapLibre traces<a class="anchor-link" href="#Migrating-from-Mapbox-traces-to-MapLibre-traces">¶</a></h2><p>Plotly.py v5.24.0 introduced a set of trace types for maps with tile underlays, including from Plotly Express:</p>
 <ul>
 <li><code>px.scatter_map</code></li>
 <li><code>px.line_map</code></li>
@@ -40,22 +40,23 @@ thumbnail: thumbnail/mapbox-layers.png
 <li>Verify your <code>map_style</code> settings. With <code>mapbox</code> traces, we bundle <code>basic</code>, <code>streets</code>, <code>outdoors</code>, <code>light</code>, <code>dark</code>, <code>satellite</code>, and <code>satellite-streets</code> styles, using Mapbox styling. These style names are still available, but they now reference slightly different styles provided by other tools.</li>
 </ol>
 <p>Note that Mapbox API keys are no longer required for Plotly-provided styles, but using external styles in your Plotly maps remains supported with the existing API.</p>
-<h3 id="Style-changes">Style changes<a class="anchor-link" href="#Style-changes">&#182;</a></h3><p>Built-in styles in map traces are free styles from <a href="https://carto.com">Carto</a> and <a href="https://www.esri.com/en-us/home">ESRI</a>. Several names are re-used from the previous Mapbox styles.</p>
+<h3 id="Style-changes">Style changes<a class="anchor-link" href="#Style-changes">¶</a></h3><p>Built-in styles in map traces are free styles from <a href="https://carto.com">Carto</a> and <a href="https://www.esri.com/en-us/home">ESRI</a>. Several names are re-used from the previous Mapbox styles.</p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/plotly/plotly.js/master/test/image/baselines/map_predefined-styles1.png" alt="Style comparison part 1" width="45%" />
-  <img src="https://raw.githubusercontent.com/plotly/plotly.js/master/test/image/baselines/map_predefined-styles2.png" alt="Style comparison part 2" width="45%" />
-</p><p>Compare to the previous Mapbox styles:</p>
+<img alt="Style comparison part 1" src="https://raw.githubusercontent.com/plotly/plotly.js/master/test/image/baselines/map_predefined-styles1.png" width="45%"/>
+<img alt="Style comparison part 2" src="https://raw.githubusercontent.com/plotly/plotly.js/master/test/image/baselines/map_predefined-styles2.png" width="45%"/>
+</p>
+<p>Compare to the previous Mapbox styles:</p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/plotly/graphing-library-docs/master/all_static/images/mapbox_1.png" alt="Style comparison part 1" width="45%" />
-  <img src="https://raw.githubusercontent.com/plotly/graphing-library-docs/master/all_static/images/mapbox_2.png" alt="Style comparison part 2" width="45%" />
+<img alt="Style comparison part 1" src="https://raw.githubusercontent.com/plotly/graphing-library-docs/master/all_static/images/mapbox_1.png" width="45%"/>
+<img alt="Style comparison part 2" src="https://raw.githubusercontent.com/plotly/graphing-library-docs/master/all_static/images/mapbox_2.png" width="45%"/>
 </p>
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=cb7a6456"><div class="prompt input_prompt">
 </div><div class="inner_cell">
 <div class="text_cell_render border-box-sizing rendered_html">
-<h3 id="What-About-Dash?">What About Dash?<a class="anchor-link" href="#What-About-Dash?">&#182;</a></h3><p><a href="https://dash.plot.ly/">Dash</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<h3 id="What-About-Dash?">What About Dash?<a class="anchor-link" href="#What-About-Dash?">¶</a></h3><p><a href="https://dash.plot.ly/">Dash</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
 <p>Learn about how to install Dash at <a href="https://dash.plot.ly/installation">https://dash.plot.ly/installation</a>.</p>
 <p>Everywhere in this page that you see <code>fig.show()</code>, you can display the same figure in a Dash application by passing it to the <code>figure</code> argument of the <a href="https://dash.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dash_core_components</code> package like this:</p>
 <div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">plotly.graph_objects</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">go</span> <span class="c1"># or plotly.express as px</span>
@@ -72,12 +73,11 @@ thumbnail: thumbnail/mapbox-layers.png
 
 <span class="n">app</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">debug</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">use_reloader</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>  <span class="c1"># Turn off reloader if inside Jupyter</span>
 </pre></div>
-
 </div>
 </div>
 </div>
 
- 
+
 
 
 {% endraw %}
